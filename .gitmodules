@@ -1,0 +1,6 @@
+[submodule "rf-detr"]
+	path = rf-detr
+	url = https://github.com/roboflow/rf-detr
+[submodule "D-FINE"]
+	path = D-FINE
+	url = https://github.com/Peterande/D-FINE
